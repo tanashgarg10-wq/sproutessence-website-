@@ -1,0 +1,7 @@
+import type { Metadata } from "next";
+import { PageHero } from "@/components/PageHero";
+import { ProductGrid } from "@/components/ProductGrid";
+import { getProductsByCategory } from "@/lib/catalog";
+
+export const metadata: Metadata = { title: "Professional Microgreen Grow Racks", description: "Compact single-level 2-tray and 3-tray indoor microgreen grow stations with dedicated grow lighting." };
+export default function GrowRacksPage() { return <main><PageHero eyebrow="Professional growing stations" title="Compact setups for consistent indoor growing." description="These are purpose-built single-level stations—not multi-tier warehouse racks—with dedicated lighting above organised tray space." /><section className="section"><div className="shell"><ProductGrid products={getProductsByCategory("grow-rack")} /></div></section><section className="section tinted"><div className="shell feature-points"><article><span>01</span><h3>Controlled grow lighting</h3><p>Dedicated artificial light for indoor microgreen cultivation.</p></article><article><span>02</span><h3>Space efficient</h3><p>A compact footprint that keeps the trays and lighting together.</p></article><article><span>03</span><h3>Organised setup</h3><p>One purpose-built station for regular growing at home or work.</p></article><article><span>04</span><h3>Made for regular growers</h3><p>Suitable for enthusiasts, chefs, restaurants and small-scale growers.</p></article></div></section></main>; }

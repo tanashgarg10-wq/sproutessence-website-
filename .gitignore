@@ -1,0 +1,24 @@
+.next/
+.open-next/
+node_modules/
+.wrangler/
+.env
+.env.local
+*.log
+work/
+outputs/
+.sites-runtime/
+dist/
+*.tsbuildinfo
+.dev.vars
+.dev.vars.*
+.env.*
+!.env.example
+
+# Private deployment settings and local storage
+*.key
+*.pem
+*.sqlite*
+*.db
+.env.local
+.dev.vars*

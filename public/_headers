@@ -1,0 +1,7 @@
+/owner-sw.js
+  Service-Worker-Allowed: /owner
+  Cache-Control: no-cache
+
+/owner/*
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: same-origin

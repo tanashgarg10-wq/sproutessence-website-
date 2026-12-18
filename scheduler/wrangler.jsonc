@@ -1,0 +1,8 @@
+{
+  "name": "sproutessence-order-reminders",
+  "main": "worker.ts",
+  "compatibility_date": "2026-09-18",
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": { "ORDER_JOB_URL": "https://sproutessence.com/api/jobs/run" },
+  "observability": { "enabled": true }
+}
